@@ -1,0 +1,10 @@
+{
+  "name": "Little Explorer by PHLabs",
+  "short_name": "Explorer",
+  "description": "Belajar sambil bermain untuk anak usia 3–8 tahun.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8ec",
+  "theme_color": "#fff8ec",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

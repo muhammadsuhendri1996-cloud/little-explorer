@@ -1,0 +1,6 @@
+{
+  "appId": "com.phlabs.littleexplorer",
+  "appName": "Little Explorer",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
